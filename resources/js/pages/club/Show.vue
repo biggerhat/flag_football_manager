@@ -321,8 +321,8 @@ async function takeOut(id: number, name: string) {
                         <InputError :message="invite.errors.email" />
                         <p class="text-xs text-muted-foreground">
                             <span v-for="r in club.roles" :key="r" class="mr-3">
-                                <strong class="capitalize">{{ r }}</strong
-                                >: {{ roleHelp[r] }}.
+                                <strong class="capitalize">{{ r }}</strong>:
+                                {{ roleHelp[r] }}.
                             </span>
                         </p>
                     </div>

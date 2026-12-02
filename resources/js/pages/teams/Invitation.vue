@@ -48,8 +48,7 @@ function join() {
             </p>
             <p v-else class="text-sm">
                 You’ve been invited to join <strong>{{ team }}</strong> as a
-                <strong>{{ role }}</strong
-                >.
+                <strong>{{ role }}</strong>.
             </p>
 
             <template v-if="$page.props.auth.user">
