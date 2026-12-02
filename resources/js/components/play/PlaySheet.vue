@@ -49,9 +49,8 @@ const titleClass = computed(
     () =>
         (props.large
             ? { xl: 'text-5xl', lg: 'text-4xl', md: 'text-2xl', sm: 'text-lg' }
-            : { xl: 'text-3xl', lg: 'text-2xl', md: 'text-lg', sm: 'text-sm' })[
-            props.size
-        ],
+            : { xl: 'text-3xl', lg: 'text-2xl', md: 'text-lg', sm: 'text-sm' }
+        )[props.size],
 );
 const textClass = computed(
     () =>
@@ -62,7 +61,8 @@ const textClass = computed(
                   lg: 'text-base',
                   md: 'text-sm',
                   sm: 'text-[10px]',
-              })[props.size],
+              }
+        )[props.size],
 );
 const mutedClass = computed(() =>
     props.dark ? 'text-neutral-300' : 'text-neutral-600',

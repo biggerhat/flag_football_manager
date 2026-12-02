@@ -332,8 +332,8 @@ async function deleteTeam() {
                     <InputError :message="inviteForm.errors.email" />
                     <p class="text-xs text-muted-foreground">
                         <span v-for="r in roles" :key="r" class="mr-3">
-                            <strong class="capitalize">{{ r }}</strong
-                            >: {{ roleHelp[r] }}.
+                            <strong class="capitalize">{{ r }}</strong>:
+                            {{ roleHelp[r] }}.
                         </span>
                     </p>
                 </div>
