@@ -156,8 +156,8 @@ test('the teams overview lists every team with its record and role', function ()
 
     $this->get(route('teams.index'))->assertOk()->assertInertia(fn ($page) => $page
         ->has('teams', 2)
-        ->where('teams.0.record.wins', 1)
-        ->where('teams.0.role', 'owner'));
+        ->where('teams', fn ($teams) => collect($teams)->firstWhere('id', $a->id)['record']['wins'] === 1
+            && collect($teams)->firstWhere('id', $a->id)['role'] === 'owner'));
 });
 
 test('coaches and viewers in a club get that role on every team, and can be changed', function () {
