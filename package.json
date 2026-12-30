@@ -20,7 +20,7 @@
         "class-variance-authority": "^0.7.1",
         "clsx": "^2.1.1",
         "laravel-vite-plugin": "^3.2.1",
-        "reka-ui": "^2.9.8",
+        "reka-ui": "^2.12.0",
         "tailwind-merge": "^3.7.1",
         "tailwindcss": "^4.3.5",
         "tw-animate-css": "^1.2.5",
